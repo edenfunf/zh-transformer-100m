@@ -1,0 +1,133 @@
+{
+  "sample": 76,
+  "model": "SWA_contrast",
+  "weights_sha256": "1e9eb5bd592224f6b50aaea054285f755d46256a92a0b30065680484ef770ab2",
+  "device": "CPU FP32",
+  "output_match": true,
+  "chars": 64,
+  "generated_tokens": 48,
+  "score": "0.4 * probability - 0.6 * max_cosine",
+  "steps": [
+    {
+      "step": 17,
+      "chosen": "希望",
+      "candidates": [
+        {
+          "token_id": 1505,
+          "token": "希望",
+          "probability": 0.06075207144021988,
+          "max_cosine": 0.5552240610122681,
+          "score": -0.30883359909057617,
+          "probability_rank": 1,
+          "score_rank": 1
+        },
+        {
+          "token_id": 631,
+          "token": "并",
+          "probability": 0.04569987580180168,
+          "max_cosine": 0.6885260343551636,
+          "score": -0.3948357105255127,
+          "probability_rank": 2,
+          "score_rank": 2
+        },
+        {
+          "token_id": 1138,
+          "token": "因为",
+          "probability": 0.02363424003124237,
+          "max_cosine": 0.743702232837677,
+          "score": -0.43676766753196716,
+          "probability_rank": 3,
+          "score_rank": 3
+        }
+      ]
+    },
+    {
+      "step": 19,
+      "chosen": "早日",
+      "candidates": [
+        {
+          "token_id": 2045,
+          "token": "继续",
+          "probability": 0.05787746608257294,
+          "max_cosine": 0.7137808799743652,
+          "score": -0.40511757135391235,
+          "probability_rank": 1,
+          "score_rank": 3
+        },
+        {
+          "token_id": 7348,
+          "token": "尽快",
+          "probability": 0.0431838296353817,
+          "max_cosine": 0.7038303017616272,
+          "score": -0.4050246477127075,
+          "probability_rank": 2,
+          "score_rank": 2
+        },
+        {
+          "token_id": 11435,
+          "token": "早日",
+          "probability": 0.027822451665997505,
+          "max_cosine": 0.6432523727416992,
+          "score": -0.3748224377632141,
+          "probability_rank": 3,
+          "score_rank": 1
+        }
+      ]
+    },
+    {
+      "step": 20,
+      "chosen": "康复",
+      "candidates": [
+        {
+          "token_id": 8772,
+          "token": "康复",
+          "probability": 0.41878756880760193,
+          "max_cosine": 0.5713018178939819,
+          "score": -0.1752660721540451,
+          "probability_rank": 1,
+          "score_rank": 1
+        },
+        {
+          "token_id": 3308,
+          "token": "恢复",
+          "probability": 0.1155378669500351,
+          "max_cosine": 0.38621872663497925,
+          "score": -0.1855161041021347,
+          "probability_rank": 2,
+          "score_rank": 2
+        },
+        {
+          "token_id": 13400,
+          "token": "摆脱",
+          "probability": 0.026532607153058052,
+          "max_cosine": 0.46473437547683716,
+          "score": -0.26822757720947266,
+          "probability_rank": 3,
+          "score_rank": 3
+        }
+      ]
+    }
+  ],
+  "intervention": {
+    "fixed_first_n": 18,
+    "change_step": 19,
+    "decode_after": "Contrastive Search",
+    "branches": [
+      {
+        "step19": "继续",
+        "next_token": "支持",
+        "continuation_excerpt": "支持他"
+      },
+      {
+        "step19": "尽快",
+        "next_token": "恢复",
+        "continuation_excerpt": "恢复健康"
+      },
+      {
+        "step19": "早日",
+        "next_token": "康复",
+        "continuation_excerpt": "康复"
+      }
+    ]
+  }
+}

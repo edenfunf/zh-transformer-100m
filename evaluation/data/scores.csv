@@ -1,0 +1,127 @@
+﻿metric,unit,n,model,name,score
+macro,bpb,1024,SWA,我们的模型,1.34625073
+macro,bpb,1024,Yumiao,Yumiao Base,1.28344463
+macro,bpb,1024,mm2,MiniMind2 Base,1.4563023
+macro,bpb,1024,wz,闻仲 GPT-2,1.35486123
+macro,bpb,1024,gpt2,GPT-2,3.02176599
+macro,bpb,1024,smol,SmolLM2-135M,1.83844555
+macro,bpb,1024,opt,OPT-125M,3.00220988
+mini,bpb,256,SWA,我们的模型,0.93343561
+mini,bpb,256,Yumiao,Yumiao Base,1.14451643
+mini,bpb,256,mm2,MiniMind2 Base,0.8269816
+mini,bpb,256,wz,闻仲 GPT-2,1.13664165
+mini,bpb,256,gpt2,GPT-2,2.81192561
+mini,bpb,256,smol,SmolLM2-135M,1.46836183
+mini,bpb,256,opt,OPT-125M,2.82864487
+edu,bpb,256,SWA,我们的模型,1.24063007
+edu,bpb,256,Yumiao,Yumiao Base,1.27584118
+edu,bpb,256,mm2,MiniMind2 Base,1.49158413
+edu,bpb,256,wz,闻仲 GPT-2,1.27217686
+edu,bpb,256,gpt2,GPT-2,2.9367226
+edu,bpb,256,smol,SmolLM2-135M,1.69077529
+edu,bpb,256,opt,OPT-125M,2.88479295
+sky,bpb,256,SWA,我们的模型,1.43676241
+sky,bpb,256,Yumiao,Yumiao Base,1.21649171
+sky,bpb,256,mm2,MiniMind2 Base,1.59824016
+sky,bpb,256,wz,闻仲 GPT-2,1.25974508
+sky,bpb,256,gpt2,GPT-2,3.11729603
+sky,bpb,256,smol,SmolLM2-135M,1.92710931
+sky,bpb,256,opt,OPT-125M,3.09295925
+news,bpb,256,SWA,我们的模型,1.77417482
+news,bpb,256,Yumiao,Yumiao Base,1.49692918
+news,bpb,256,mm2,MiniMind2 Base,1.90840329
+news,bpb,256,wz,闻仲 GPT-2,1.75088135
+news,bpb,256,gpt2,GPT-2,3.22111971
+news,bpb,256,smol,SmolLM2-135M,2.26753579
+news,bpb,256,opt,OPT-125M,3.20244243
+xcopa,pct,500,SWA,我们的模型,49.8
+xcopa,pct,500,Yumiao,Yumiao Base,55.2
+xcopa,pct,500,mm2,MiniMind2 Base,54.8
+xcopa,pct,500,wz,闻仲 GPT-2,54.6
+xcopa,pct,500,gpt2,GPT-2,48.6
+xcopa,pct,500,smol,SmolLM2-135M,50.8
+xcopa,pct,500,opt,OPT-125M,51.4
+xw,pct,504,SWA,我们的模型,58.53174603
+xw,pct,504,Yumiao,Yumiao Base,65.27777778
+xw,pct,504,mm2,MiniMind2 Base,53.37301587
+xw,pct,504,wz,闻仲 GPT-2,62.5
+xw,pct,504,gpt2,GPT-2,54.16666667
+xw,pct,504,smol,SmolLM2-135M,55.15873016
+xw,pct,504,opt,OPT-125M,49.4047619
+xw_clean,pct,495,SWA,我们的模型,58.78787879
+xw_clean,pct,495,Yumiao,Yumiao Base,65.25252525
+xw_clean,pct,495,mm2,MiniMind2 Base,53.13131313
+xw_clean,pct,495,wz,闻仲 GPT-2,62.62626263
+xw_clean,pct,495,gpt2,GPT-2,54.34343434
+xw_clean,pct,495,smol,SmolLM2-135M,55.35353535
+xw_clean,pct,495,opt,OPT-125M,49.29292929
+piqa,pct,1838,SWA,我们的模型,53.15560392
+piqa,pct,1838,Yumiao,Yumiao Base,59.52121872
+piqa,pct,1838,mm2,MiniMind2 Base,52.06746464
+piqa,pct,1838,wz,闻仲 GPT-2,54.02611534
+piqa,pct,1838,gpt2,GPT-2,62.89445049
+piqa,pct,1838,smol,SmolLM2-135M,68.44396083
+piqa,pct,1838,opt,OPT-125M,63.00326442
+piqa_norm,pct,1838,SWA,我们的模型,52.01305767
+piqa_norm,pct,1838,Yumiao,Yumiao Base,59.46681175
+piqa_norm,pct,1838,mm2,MiniMind2 Base,50.59847661
+piqa_norm,pct,1838,wz,闻仲 GPT-2,52.7203482
+piqa_norm,pct,1838,gpt2,GPT-2,62.51360174
+piqa_norm,pct,1838,smol,SmolLM2-135M,68.49836779
+piqa_norm,pct,1838,opt,OPT-125M,62.02393906
+ceval,pct,1346,SWA,我们的模型,22.36255572
+ceval,pct,1346,Yumiao,Yumiao Base,23.62555721
+ceval,pct,1346,mm2,MiniMind2 Base,23.32838039
+ceval,pct,1346,wz,闻仲 GPT-2,24.36849926
+ceval,pct,1346,gpt2,GPT-2,23.17979198
+ceval,pct,1346,smol,SmolLM2-135M,25.11144131
+ceval,pct,1346,opt,OPT-125M,22.95690936
+ceval_macro,pct,1346,SWA,我们的模型,21.34430531
+ceval_macro,pct,1346,Yumiao,Yumiao Base,22.67786139
+ceval_macro,pct,1346,mm2,MiniMind2 Base,23.38802481
+ceval_macro,pct,1346,wz,闻仲 GPT-2,23.52684295
+ceval_macro,pct,1346,gpt2,GPT-2,22.45250736
+ceval_macro,pct,1346,smol,SmolLM2-135M,24.86401374
+ceval_macro,pct,1346,opt,OPT-125M,22.12920615
+bele_token,pct,900,SWA,我们的模型,29.38888889
+bele_token,pct,900,Yumiao,Yumiao Base,29.11111111
+bele_token,pct,900,mm2,MiniMind2 Base,30.94444444
+bele_token,pct,900,wz,闻仲 GPT-2,31.44444444
+bele_token,pct,900,gpt2,GPT-2,28.5
+bele_token,pct,900,smol,SmolLM2-135M,29.27777778
+bele_token,pct,900,opt,OPT-125M,28.11111111
+bele_byte,pct,900,SWA,我们的模型,29.83333333
+bele_byte,pct,900,Yumiao,Yumiao Base,29.77777778
+bele_byte,pct,900,mm2,MiniMind2 Base,31.16666667
+bele_byte,pct,900,wz,闻仲 GPT-2,30.77777778
+bele_byte,pct,900,gpt2,GPT-2,27.61111111
+bele_byte,pct,900,smol,SmolLM2-135M,29.61111111
+bele_byte,pct,900,opt,OPT-125M,27.44444444
+bele_total,pct,900,SWA,我们的模型,30.05555556
+bele_total,pct,900,Yumiao,Yumiao Base,31.55555556
+bele_total,pct,900,mm2,MiniMind2 Base,31.05555556
+bele_total,pct,900,wz,闻仲 GPT-2,32.77777778
+bele_total,pct,900,gpt2,GPT-2,32.38888889
+bele_total,pct,900,smol,SmolLM2-135M,32.05555556
+bele_total,pct,900,opt,OPT-125M,30.55555556
+c3_token,pct,3219,SWA,我们的模型,35.22833178
+c3_token,pct,3219,Yumiao,Yumiao Base,40.57160609
+c3_token,pct,3219,mm2,MiniMind2 Base,42.34234234
+c3_token,pct,3219,wz,闻仲 GPT-2,45.0139795
+c3_token,pct,3219,gpt2,GPT-2,43.9888164
+c3_token,pct,3219,smol,SmolLM2-135M,41.13078596
+c3_token,pct,3219,opt,OPT-125M,43.58496427
+c3_byte,pct,3219,SWA,我们的模型,36.82820752
+c3_byte,pct,3219,Yumiao,Yumiao Base,43.42963653
+c3_byte,pct,3219,mm2,MiniMind2 Base,43.83348866
+c3_byte,pct,3219,wz,闻仲 GPT-2,45.72848711
+c3_byte,pct,3219,gpt2,GPT-2,44.92078285
+c3_byte,pct,3219,smol,SmolLM2-135M,41.44144144
+c3_byte,pct,3219,opt,OPT-125M,44.61012737
+c3_total,pct,3219,SWA,我们的模型,33.39546443
+c3_total,pct,3219,Yumiao,Yumiao Base,40.72693383
+c3_total,pct,3219,mm2,MiniMind2 Base,41.75209692
+c3_total,pct,3219,wz,闻仲 GPT-2,42.09381796
+c3_total,pct,3219,gpt2,GPT-2,39.91922957
+c3_total,pct,3219,smol,SmolLM2-135M,38.61447655
+c3_total,pct,3219,opt,OPT-125M,40.97545822

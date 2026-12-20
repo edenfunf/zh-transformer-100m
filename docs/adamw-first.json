@@ -1,0 +1,54 @@
+{
+  "design": "3761d9eb3df5a17a3224eac208bea1d813a27f4268061c0222a49cda01549b3a",
+  "parent": "2425d5c2fb3bf1f0729d75b5aedc277a62f9121528a7eb3ba3b6a93a9bec1cf8",
+  "step": 768,
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "torch": "2.12.1+cu130",
+  "results": [
+    {
+      "seed": 737003,
+      "targets": 4085,
+      "reset": {
+        "grad_sha": "fd7b022f1f23568e595564bf14e400ac159a3b872cd759526a28a6b1badfac6b",
+        "grad_norm": 3.7144453525543213,
+        "update_rms": 2.9438074371793993e-05
+      },
+      "archived_keep": {
+        "grad_sha": "fd7b022f1f23568e595564bf14e400ac159a3b872cd759526a28a6b1badfac6b",
+        "grad_norm": 3.7144453525543213,
+        "update_rms": 6.644987627201475e-06
+      },
+      "ratio": 4.43011725880245
+    },
+    {
+      "seed": 737021,
+      "targets": 4084,
+      "reset": {
+        "grad_sha": "edc1541fbbcb59a2582fbe727aa01d39c7ae7ba603a6fd902a08fce8f9baee0b",
+        "grad_norm": 3.3970441818237305,
+        "update_rms": 2.9635416780055275e-05
+      },
+      "archived_keep": {
+        "grad_sha": "edc1541fbbcb59a2582fbe727aa01d39c7ae7ba603a6fd902a08fce8f9baee0b",
+        "grad_norm": 3.3970441818237305,
+        "update_rms": 6.791048816632954e-06
+      },
+      "ratio": 4.363893940427999
+    },
+    {
+      "seed": 737039,
+      "targets": 4088,
+      "reset": {
+        "grad_sha": "aec8b373649adbf3b28cfced349cf8b71edfd3f8c0598eb70f53926b8ad98ed7",
+        "grad_norm": 3.134580135345459,
+        "update_rms": 2.955443599142661e-05
+      },
+      "archived_keep": {
+        "grad_sha": "aec8b373649adbf3b28cfced349cf8b71edfd3f8c0598eb70f53926b8ad98ed7",
+        "grad_norm": 3.134580135345459,
+        "update_rms": 6.727798480707531e-06
+      },
+      "ratio": 4.392883656693372
+    }
+  ]
+}

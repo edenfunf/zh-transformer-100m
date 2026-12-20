@@ -1,0 +1,32 @@
+{
+  "sha256": "1e9eb5bd592224f6b50aaea054285f755d46256a92a0b30065680484ef770ab2",
+  "parameters": 100092672,
+  "tokenizer_sha256": "55d543aedc2567d2083309e6062414dfcaeb384fcc4153c8ce726da71d99e992",
+  "initialization_seed": 314,
+  "trajectory": {
+    "parent": "V1",
+    "parent_targets": 500000000,
+    "continued_targets": 3138388,
+    "order": 743003,
+    "updates": 768,
+    "adam_initial_step": 122332,
+    "clip": 1.0,
+    "doc_mask": "isolated",
+    "average": [
+      269,
+      768
+    ],
+    "accumulation": "float64",
+    "optimizer_in_checkpoint": false
+  },
+  "inference": {
+    "device": "cpu",
+    "dtype": "float32",
+    "decode": "contrast",
+    "k": 3,
+    "alpha": 0.6,
+    "cache": "shared prefix",
+    "max_tokens": 128,
+    "max_chars": 64
+  }
+}

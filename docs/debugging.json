@@ -1,0 +1,370 @@
+{
+  "adamw": {
+    "order_of_first_update": 737003,
+    "replayed_updates": 768,
+    "matching_log_windows": 12,
+    "learning_rate": 3e-05,
+    "first_update": {
+      "reset": {
+        "grad_sha": "fd7b022f1f23568e595564bf14e400ac159a3b872cd759526a28a6b1badfac6b",
+        "grad_norm": 3.7144453525543213,
+        "update_rms": 2.9438074371793993e-05
+      },
+      "keep": {
+        "grad_sha": "fd7b022f1f23568e595564bf14e400ac159a3b872cd759526a28a6b1badfac6b",
+        "grad_norm": 3.7144453525543213,
+        "update_rms": 6.644987627201475e-06
+      }
+    },
+    "reset_over_keep_rms": 4.43011725880245,
+    "articles": 384,
+    "positions_per_article": 32,
+    "updates": [
+      "192",
+      "384"
+    ],
+    "bootstrap_draws": 20000,
+    "nll": {
+      "parent": 4.068218165662679,
+      "arms": {
+        "reset": {
+          "mean": 4.087382557665003,
+          "by_order": {
+            "737003": 4.086531775865724,
+            "737021": 4.088113021877923,
+            "737039": 4.087502875251363
+          }
+        },
+        "keep": {
+          "mean": 4.067818422185713,
+          "by_order": {
+            "737003": 4.066475590800375,
+            "737021": 4.068064484899234,
+            "737039": 4.0689151908575285
+          }
+        }
+      },
+      "contrasts": {
+        "keep-reset": {
+          "diff": -0.019564135479290073,
+          "by_order": {
+            "737003": -0.020056185065347787,
+            "737021": -0.02004853697868884,
+            "737039": -0.018587684393833587
+          },
+          "ci": [
+            -0.021150558054426297,
+            -0.01801580141343303
+          ]
+        },
+        "reset-parent": {
+          "diff": 0.019164392002323994,
+          "by_order": {
+            "737003": 0.01831361020304456,
+            "737021": 0.019894856215244044,
+            "737039": 0.019284709588683373
+          },
+          "ci": [
+            0.011838760234607731,
+            0.02659141088837053
+          ]
+        },
+        "keep-parent": {
+          "diff": -0.00039974347696607946,
+          "by_order": {
+            "737003": -0.0017425748623032256,
+            "737021": -0.00015368076344479675,
+            "737039": 0.0006970251948497838
+          },
+          "ci": [
+            -0.007520851763128627,
+            0.006887488604233292
+          ]
+        }
+      }
+    },
+    "blind_generation": {
+      "order": 737003,
+      "prompts": 96,
+      "both_judges_accepted": {
+        "reset": 17,
+        "keep": 14
+      }
+    }
+  },
+  "replay": {
+    "from_step": 5000,
+    "through_step": 10000,
+    "historical_bpb": 1.7501636968174767,
+    "historical_mini_bpb": 1.424852258967205,
+    "initial_runs_bpb": {
+      "control": {
+        "mini": 1.4236150574253874,
+        "edu": 1.562479248572343,
+        "sky": 1.7914953976551191,
+        "news": 2.2220612033518665,
+        "mean": 1.749912726751179
+      },
+      "control-repeat": {
+        "mini": 1.426114029816948,
+        "edu": 1.5645011982111274,
+        "sky": 1.7936017468891956,
+        "news": 2.220039236972434,
+        "mean": 1.7510640529724262
+      },
+      "permuted": {
+        "mini": 1.433040556634782,
+        "edu": 1.539428815977469,
+        "sky": 1.7756444599136607,
+        "news": 2.1874522954554596,
+        "mean": 1.7338915319953427
+      }
+    },
+    "default": {
+      "runtime": {
+        "torch": "2.12.1+cu130",
+        "cuda": "13.0",
+        "gpu": "NVIDIA GeForce RTX 5070",
+        "deterministic": false,
+        "workspace": null,
+        "allow_tf32": false
+      },
+      "step": 5001,
+      "valid": 4089,
+      "loss": {
+        "train_1": 4.970571994781494,
+        "train_2": 4.970571994781494,
+        "order_1": 4.970571994781494,
+        "order_2": 4.970571994781494
+      },
+      "pre_clip_norm": {
+        "train_1": 1.3733958005905151,
+        "train_2": 1.373417854309082,
+        "order_1": 1.373412847518921,
+        "order_2": 1.373461365699768
+      },
+      "changed_tensors_out_of_74": {
+        "train_1 vs train_2": {
+          "gradients_before_clip": 69,
+          "gradients_after_clip": 74,
+          "parameters_after": 74
+        },
+        "train_1 vs order_1": {
+          "gradients_before_clip": 69,
+          "gradients_after_clip": 74,
+          "parameters_after": 74
+        },
+        "train_1 vs order_2": {
+          "gradients_before_clip": 69,
+          "gradients_after_clip": 74,
+          "parameters_after": 74
+        },
+        "train_2 vs order_1": {
+          "gradients_before_clip": 69,
+          "gradients_after_clip": 74,
+          "parameters_after": 74
+        },
+        "train_2 vs order_2": {
+          "gradients_before_clip": 69,
+          "gradients_after_clip": 74,
+          "parameters_after": 74
+        },
+        "order_1 vs order_2": {
+          "gradients_before_clip": 69,
+          "gradients_after_clip": 74,
+          "parameters_after": 74
+        }
+      }
+    },
+    "strict": {
+      "runtime": {
+        "torch": "2.12.1+cu130",
+        "cuda": "13.0",
+        "gpu": "NVIDIA GeForce RTX 5070",
+        "deterministic": true,
+        "workspace": ":4096:8",
+        "allow_tf32": false
+      },
+      "step": 5001,
+      "valid": 4089,
+      "loss": {
+        "train_1": 4.970571994781494,
+        "train_2": 4.970571994781494,
+        "order_1": 4.970571994781494,
+        "order_2": 4.970571994781494
+      },
+      "pre_clip_norm": {
+        "train_1": 1.3735100030899048,
+        "train_2": 1.3735100030899048,
+        "order_1": 1.3735100030899048,
+        "order_2": 1.3735100030899048
+      },
+      "changed_tensors_out_of_74": {
+        "train_1 vs train_2": {
+          "gradients_before_clip": 0,
+          "gradients_after_clip": 0,
+          "parameters_after": 0
+        },
+        "train_1 vs order_1": {
+          "gradients_before_clip": 0,
+          "gradients_after_clip": 0,
+          "parameters_after": 0
+        },
+        "train_1 vs order_2": {
+          "gradients_before_clip": 0,
+          "gradients_after_clip": 0,
+          "parameters_after": 0
+        },
+        "train_2 vs order_1": {
+          "gradients_before_clip": 0,
+          "gradients_after_clip": 0,
+          "parameters_after": 0
+        },
+        "train_2 vs order_2": {
+          "gradients_before_clip": 0,
+          "gradients_after_clip": 0,
+          "parameters_after": 0
+        },
+        "order_1 vs order_2": {
+          "gradients_before_clip": 0,
+          "gradients_after_clip": 0,
+          "parameters_after": 0
+        }
+      }
+    },
+    "strict_bpb": {
+      "control": 1.7515239216917036,
+      "repeat": 1.7515239216917036,
+      "permuted": 1.7364740536507597,
+      "permuted-20261218": 1.736250612574853,
+      "permuted-20261219": 1.7421339803716618,
+      "tail100-20261217": 1.7496598722433416
+    },
+    "strict_original_order_measurement_sha256": {
+      "control": "515277f3f8c648055921d791767bda14d41cdc20b03d8067a0ac63b5e1f61486",
+      "repeat": "515277f3f8c648055921d791767bda14d41cdc20b03d8067a0ac63b5e1f61486"
+    },
+    "relative_gain_lost_with_original_last_100_batches": 0.87614180780252
+  },
+  "cross_entropy": {
+    "order": 787003,
+    "shape": [
+      4096,
+      32000
+    ],
+    "dtype": "torch.bfloat16",
+    "valid": 4086,
+    "changed_gradient_tensors": {
+      "original": 0,
+      "repeat": 0,
+      "rows": 74,
+      "checkpoint": 0,
+      "both": 74
+    },
+    "cross_entropy": {
+      "original": {
+        "mean_loss": 3.781114101409912,
+        "logits_gradient_sha256": "883a6b494b7d19746991ea1eac7ad76641d2c2cfcc4c10e10040aff332408f79"
+      },
+      "inside": {
+        "mean_loss": 3.7812588214874268,
+        "logits_gradient_sha256": "f892e833c3cdccf82a83e99c30c4e5f71a9ccb8c0c96e372529820aa50fc59e2"
+      },
+      "outside": {
+        "mean_loss": 3.7812588214874268,
+        "logits_gradient_sha256": "f892e833c3cdccf82a83e99c30c4e5f71a9ccb8c0c96e372529820aa50fc59e2"
+      },
+      "rows": {
+        "mean_loss": 3.7812588214874268,
+        "logits_gradient_sha256": "f892e833c3cdccf82a83e99c30c4e5f71a9ccb8c0c96e372529820aa50fc59e2"
+      },
+      "native_rows": {
+        "mean_loss": 3.781114101409912,
+        "logits_gradient_sha256": "883a6b494b7d19746991ea1eac7ad76641d2c2cfcc4c10e10040aff332408f79"
+      }
+    },
+    "replay": {
+      "steps": 180,
+      "maxima": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshots": {
+        "60": true,
+        "120": true
+      },
+      "archived": "f2b36cdb8273bb3541e97d433ac581250a4b4fdfb85cd8ffc9b48bdcef0ceb58",
+      "model": "f2b36cdb8273bb3541e97d433ac581250a4b4fdfb85cd8ffc9b48bdcef0ceb58"
+    }
+  },
+  "replay_followup": {
+    "common_order_from_step": 10001,
+    "through_step": 11000,
+    "bpb_by_step": {
+      "10000": {
+        "control": {
+          "mini": 1.4253321969410353,
+          "edu": 1.563103233745361,
+          "sky": 1.7927036469777464,
+          "news": 2.224956609102671,
+          "mean": 1.7515239216917036
+        },
+        "permuted": {
+          "mini": 1.433991566739522,
+          "edu": 1.5423525823067272,
+          "sky": 1.7795072184401366,
+          "news": 2.1900448471166527,
+          "mean": 1.7364740536507597
+        },
+        "permuted-20261218": {
+          "mini": 1.4365750202281264,
+          "edu": 1.5490443770863997,
+          "sky": 1.7807145261721167,
+          "news": 2.1786685268127686,
+          "mean": 1.736250612574853
+        },
+        "permuted-20261219": {
+          "mini": 1.4281173530847109,
+          "edu": 1.5489930607321867,
+          "sky": 1.7822273252608551,
+          "news": 2.2091981824088944,
+          "mean": 1.7421339803716618
+        }
+      },
+      "11000": {
+        "control": {
+          "mini": 1.350975491081368,
+          "edu": 1.5627156409156857,
+          "sky": 1.788770165471238,
+          "news": 2.2202939066953804,
+          "mean": 1.730688801040918
+        },
+        "permuted": {
+          "mini": 1.3550795213619367,
+          "edu": 1.5505084928837385,
+          "sky": 1.783099900438339,
+          "news": 2.1976169565728965,
+          "mean": 1.7215762178142278
+        },
+        "permuted-20261218": {
+          "mini": 1.3579125480698027,
+          "edu": 1.5576608550301976,
+          "sky": 1.78819239357501,
+          "news": 2.203548066979527,
+          "mean": 1.7268284659136341
+        },
+        "permuted-20261219": {
+          "mini": 1.354925397200025,
+          "edu": 1.5525015704412894,
+          "sky": 1.7862350134869374,
+          "news": 2.198820180422755,
+          "mean": 1.7231205403877516
+        }
+      }
+    },
+    "mean_gain_retained": 0.5172391339301218
+  }
+}

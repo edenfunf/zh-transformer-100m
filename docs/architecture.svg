@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="931" viewBox="0 0 1160 931" role="img" aria-labelledby="title desc">
+<title id="title">图 2　Decoder-only Transformer（100.1M）</title>
+<desc id="desc">BPE Tokenizer 在模型外将文本转成 token ID。模型从下向上依次经过 Token Embedding、12 个 Transformer Block、Final RMSNorm 和共享权重的 LM Head。</desc>
+<defs>
+ <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9.2" refY="5.5" orient="auto"><path d="M0 0 10 5.5 0 11Z" fill="#304969"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="'Segoe UI','Microsoft YaHei','Noto Sans CJK SC','PingFang SC','Heiti SC',Arial,sans-serif" fill="#172f50">
+<g transform="translate(0,-76) scale(1)">
+<text x="340" y="109" text-anchor="middle" font-size="23" font-weight="600" fill="#172f50" >Next-token logits  ·  32,000</text>
+<path d="M340 143V119" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)" />
+<rect x="134" y="144" width="412" height="46" rx="7" fill="#ffefd4" stroke="#965a18" stroke-width="1.8" />
+<text x="340" y="174" text-anchor="middle" font-size="22" font-weight="600" fill="#172f50" >LM Head   768 → 32,000</text>
+<path d="M340 218V191" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)" />
+<rect x="134" y="219" width="412" height="40" rx="7" fill="#f1f4f8" stroke="#8396aa" stroke-width="1.8" />
+<text x="340" y="246" text-anchor="middle" font-size="22" font-weight="600" fill="#172f50" >Final RMSNorm</text>
+<path d="M340 318V260" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)" />
+<rect x="102" y="278" width="476" height="450" rx="13" fill="none" stroke="#275985" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="588" y="513" text-anchor="start" font-size="29" font-weight="700" fill="#275985" >× 12</text>
+<text x="119" y="308" text-anchor="start" font-size="20" font-weight="600" fill="#275985" >Transformer Block</text>
+<circle cx="340" cy="332" r="13" fill="white" stroke="#304969" stroke-width="2"/>
+<path d="M333 332h14 M340 325v14" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" />
+<path d="M340 369V346" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)" />
+<rect x="159" y="370" width="362" height="64" rx="8" fill="#dff2f0" stroke="#1e6d68" stroke-width="1.8" />
+<text x="340" y="394" text-anchor="middle" font-size="22" font-weight="650" fill="#172f50" >SwiGLU MLP</text>
+<text x="340" y="425" text-anchor="middle" font-size="20" font-weight="500" fill="#1e6d68" >768 → 2,048 → 768</text>
+<path d="M340 456V435" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)" />
+<rect x="206" y="457" width="268" height="36" rx="7" fill="#f1f4f8" stroke="#8396aa" stroke-width="1.8" />
+<text x="340" y="482" text-anchor="middle" font-size="20" font-weight="500" fill="#172f50" >RMSNorm</text>
+<path d="M340 529V494" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)" />
+<path d="M340 511H550V332H354" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)" />
+<circle cx="340" cy="511" r="4" fill="#304969"/>
+<circle cx="340" cy="543" r="13" fill="white" stroke="#304969" stroke-width="2"/>
+<path d="M333 543h14 M340 536v14" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" />
+<path d="M340 573V557" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)" />
+<rect x="159" y="574" width="362" height="64" rx="8" fill="#eee9fa" stroke="#695296" stroke-width="1.8" />
+<text x="340" y="599" text-anchor="middle" font-size="21" font-weight="650" fill="#172f50" >Grouped-Query Attention</text>
+<text x="340" y="627" text-anchor="middle" font-size="18.5" font-weight="500" fill="#695296" >Causal mask   ·   RoPE (Q, K)</text>
+<path d="M340 655V639" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)" />
+<rect x="206" y="656" width="268" height="36" rx="7" fill="#f1f4f8" stroke="#8396aa" stroke-width="1.8" />
+<text x="340" y="681" text-anchor="middle" font-size="20" font-weight="500" fill="#172f50" >RMSNorm</text>
+<path d="M340 740V693" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)" />
+<path d="M340 712H550V543H354" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)" />
+<circle cx="340" cy="712" r="4" fill="#304969"/>
+<rect x="134" y="741" width="412" height="47" rx="7" fill="#ffefd4" stroke="#965a18" stroke-width="1.8" />
+<text x="340" y="771.5" text-anchor="middle" font-size="22" font-weight="600" fill="#172f50" >Token Embedding   32,000 × 768</text>
+<path d="M340 813V789" fill="none" stroke="#304969" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr)" />
+<text x="340" y="836" text-anchor="middle" font-size="21" font-weight="550" fill="#172f50" >Input token IDs</text>
+<path d="M133 764H61V167H133" fill="none" stroke="#965a18" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="39" y="401" width="43" height="132" rx="2" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="61" y="426" text-anchor="middle" font-size="21" font-weight="600" fill="#965a18" >共</text>
+<text x="61" y="458" text-anchor="middle" font-size="21" font-weight="600" fill="#965a18" >享</text>
+<text x="61" y="490" text-anchor="middle" font-size="21" font-weight="600" fill="#965a18" >权</text>
+<text x="61" y="522" text-anchor="middle" font-size="21" font-weight="600" fill="#965a18" >重</text>
+
+<g id="tokenization">
+  <path d="M39 860H321M359 860H639" stroke="#91a5ba" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <path d="M340 881V845" stroke="#304969" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="213" y="882" width="254" height="48" rx="6" fill="#f2f6fb" stroke="#627e9b" stroke-width="1.6"/>
+  <text x="340" y="914" font-size="23" text-anchor="middle" font-weight="600">BPE Tokenizer</text>
+  <path d="M137 906H211" stroke="#304969" stroke-width="2.2" marker-end="url(#arr)"/>
+  <text x="86" y="913" font-size="21" text-anchor="middle" font-weight="500">输入文本</text>
+  <text x="633" y="913" text-anchor="end" font-size="19" fill="#566d84">预处理</text>
+</g><text x="702" y="121" text-anchor="start" font-size="25" font-weight="700" fill="#172f50" >模型配置</text>
+<path d="M702 138H1121" fill="none" stroke="#d2dce6" stroke-width="1.4" stroke-linejoin="round" />
+<text x="702" y="176" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >Layers</text>
+<text x="1121" y="176" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >12</text>
+<text x="702" y="220" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >Hidden size</text>
+<text x="1121" y="220" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >768</text>
+<text x="702" y="264" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >Q heads / KV heads</text>
+<text x="1121" y="264" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >12 / 4</text>
+<text x="702" y="308" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >Head dim</text>
+<text x="1121" y="308" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >64</text>
+<text x="702" y="352" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >MLP hidden size</text>
+<text x="1121" y="352" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >2,048</text>
+<path d="M702 367H1121" fill="none" stroke="#d2dce6" stroke-width="1.4" stroke-linejoin="round" />
+<text x="702" y="396" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >Position encoding</text>
+<text x="1121" y="396" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >RoPE   θ = 10,000</text>
+<text x="702" y="440" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >Normalization</text>
+<text x="1121" y="440" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >RMSNorm   ε = 10⁻⁶</text>
+<text x="702" y="484" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >训练窗口</text>
+<text x="1121" y="484" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >512 tokens</text>
+<text x="702" y="528" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >RoPE 位置表</text>
+<text x="1121" y="528" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >1,024 个位置</text>
+<text x="702" y="572" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >Vocab size</text>
+<text x="1121" y="572" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >32,000</text>
+<path d="M702 587H1121" fill="none" stroke="#d2dce6" stroke-width="1.4" stroke-linejoin="round" />
+<text x="702" y="636" text-anchor="start" font-size="25" font-weight="700" fill="#172f50" >参数分布</text>
+<path d="M702 653H1121" fill="none" stroke="#d2dce6" stroke-width="1.4" stroke-linejoin="round" />
+<text x="702" y="689" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >Token Embedding / LM Head</text>
+<text x="1121" y="689" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >24,576,000</text>
+<text x="702" y="733" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >Attention</text>
+<text x="1121" y="733" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >18,874,368</text>
+<text x="702" y="777" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >SwiGLU MLP</text>
+<text x="1121" y="777" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >56,623,104</text>
+<text x="702" y="821" text-anchor="start" font-size="20" font-weight="400" fill="#415975" >RMSNorm</text>
+<text x="1121" y="821" text-anchor="end" font-size="21" font-weight="600" fill="#172f50" >19,200</text>
+<path d="M702 851H1121" stroke="#9bafc3" stroke-width="1.5"/>
+<text x="702" y="910" text-anchor="start" font-size="22" font-weight="600" fill="#172f50">总参数量</text>
+<text x="1121" y="910" text-anchor="end" font-size="23" font-weight="700" fill="#172f50">100,092,672</text>
+</g>
+<text x="580" y="908" text-anchor="middle" font-size="20" font-weight="400" fill="#253a52">图 2　Decoder-only Transformer（100.1M）</text>
+</g>
+</svg>

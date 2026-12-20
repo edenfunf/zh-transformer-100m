@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Git 转换换行符会改变文件的 SHA-256，评测数据要保留原始字节。
+evaluation/data/*.csv -text
+evaluation/data/*.json -text
+docs/performance/paired.csv -text whitespace=cr-at-eol
